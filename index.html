@@ -1,0 +1,2087 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AzLabs — Content bằng Code, bớt chạy bằng Cơm</title>
+    <meta name="description"
+        content="Automation YouTube quy mô lớn: Make AI, Vibe Coding, tối ưu prompt Google Veo. Biến sản xuất video thành dây chuyền công nghiệp bán tự động.">
+    <meta name="keywords"
+        content="make ai, vibecoding, bán content, youtube automation, azlabs, content engineering, matrix script">
+    <meta name="author" content="AzLabs">
+    <meta property="og:title" content="AzLabs — Content bằng Code, bớt chạy bằng Cơm">
+    <meta property="og:description"
+        content="Automation YouTube quy mô lớn — dây chuyền công nghiệp bán tự động với Make AI + Vibe Coding">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://azlabs.asia">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar__inner">
+            <a href="#" class="navbar__logo">
+                <span class="logo-az">Az</span><span class="logo-labs">Labs</span>
+            </a>
+            <ul class="navbar__menu" id="navMenu">
+                <li><a href="#about" class="navbar__link">Về dự án</a></li>
+                <li><a href="#curriculum" class="navbar__link">Nội dung</a></li>
+                <li><a href="#workflows" class="navbar__link">Workflows</a></li>
+                <li><a href="#tools" class="navbar__link">Tools</a></li>
+                <li><a href="#investment" class="navbar__link">Chi phí</a></li>
+                <li><a href="#faq" class="navbar__link">FAQ</a></li>
+                <li><a href="#register" class="navbar__link navbar__link--cta">Đăng ký ngay</a></li>
+            </ul>
+            <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <canvas class="hero__canvas" id="heroCanvas"></canvas>
+        <div class="container hero__content">
+            <div class="hero__badge">⚡ Giới hạn 10 Slot / tháng — Hỗ trợ trả góp qua thẻ tín dụng</div>
+            <h1 class="hero__title">
+                Content bằng <span class="gradient-text">Code</span><br>
+                Bớt chạy bằng <span class="gradient-text-alt">Cơm</span>
+            </h1>
+            <p class="hero__subtitle">
+                Đây là <strong>đòn bẩy</strong> cho các bạn scale up quy mô làm việc lên hệ thống —
+                <strong>3 người cân 30 người</strong>. Tự tay set up hệ thống
+                <strong>Make AI đa luồng, đa nền tảng</strong>, kết hợp <strong>Vibe Coding</strong>
+                và tối ưu prompt <strong>Google Veo</strong>.
+            </p>
+            <div class="hero__actions">
+                <a href="#register" class="btn btn--primary btn--lg">
+                    <span>Nhảy vào cuộc chơi</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#about" class="btn btn--ghost btn--lg">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M12 16v-4M12 8h.01" />
+                    </svg>
+                    <span>Tìm hiểu thêm</span>
+                </a>
+            </div>
+            <div class="hero__stats">
+                <div class="stat">
+                    <span class="stat__number" data-count="3">0</span>
+                    <span class="stat__label">Người vận hành</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__number" data-count="25">0</span>
+                    <span class="stat__label">Kênh YouTube</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__number" data-count="175">0</span><span class="stat__suffix">+</span>
+                    <span class="stat__label">Video / ngày</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT / REAL TALK ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nói thẳng luôn</span>
+                <h2 class="section-title">Đây <span class="gradient-text">KHÔNG PHẢI</span> khóa học cho Newbie</h2>
+                <p class="section-desc">Đòn bẩy cho anh em đã biết việc muốn scale up lên hệ thống. MMO, YouTube,
+                    TikTok, Reel đều áp dụng được.</p>
+                <p class="hook-line" data-aos>
+                    <span class="hook-line__text">3 người cân 30 người</span>
+                </p>
+            </div>
+
+            <div class="about__grid">
+                <div class="about-card about-card--highlight" data-aos>
+                    <div class="about-card__icon">🍚</div>
+                    <h3 class="about-card__title">"Nồi cơm Thạch Sanh"</h3>
+                    <p class="about-card__desc">
+                        Một hệ thống kết hợp giữa <strong>Make AI</strong>, hệ thống <strong>Automation Matrix
+                            Script</strong>
+                        và tư duy làm <strong>YouTube Bán Content</strong>. Ăn hoài không hết, có gọi cả dòng họ nội
+                        ngoại vào "đớp"
+                        cùng thì cơm vẫn còn.
+                    </p>
+                </div>
+                <div class="about-card" data-aos>
+                    <div class="about-card__icon">🎯</div>
+                    <h3 class="about-card__title">Dành cho ai?</h3>
+                    <p class="about-card__desc">
+                        Anh em đã <strong>bầm mình với YouTube</strong> nhưng suốt ngày phải copy-paste thủ công đến mờ
+                        mắt.
+                        Đang chạy 5-10 kênh bằng <strong>sức người</strong> và muốn biến nó thành <strong>hệ thống tự
+                            vận hành</strong> —
+                        giải phóng sức lao động để tập trung vào chiến lược.
+                    </p>
+                </div>
+                <div class="about-card" data-aos>
+                    <div class="about-card__icon">📊</div>
+                    <h3 class="about-card__title">Show THỰC TẾ</h3>
+                    <p class="about-card__desc">
+                        Không show Dashboard tiền tỷ ảo lời, không show nút vàng.
+                        Show luôn <strong>chỉ số RPM</strong> thực tế, kênh bán content kết hợp
+                        <strong>Make AI + Matrix Script</strong> — bật kiếm tiền ngon lành chỉ trong <strong>1
+                            tháng</strong>.
+                    </p>
+                </div>
+                <div class="about-card" data-aos>
+                    <div class="about-card__icon">🤝</div>
+                    <h3 class="about-card__title">Tại sao share?</h3>
+                    <p class="about-card__desc">
+                        Càng nhiều người tham gia, ý tưởng về <strong>Workflow và Prompt</strong> nó càng đa dạng.
+                        Anh em cũng "đóp", cùng tối ưu cái nồi cơm này cho nó to ra.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CURRICULUM (4 Sessions) ===== -->
+    <section class="curriculum" id="curriculum">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Lộ trình</span>
+                <h2 class="section-title">4 buổi <span class="gradient-text">thực chiến</span></h2>
+                <p class="section-desc">Online Discord từ 20h — vừa học vừa làm, trải nghiệm thực tế,
+                    tự tay set up hệ thống Make AI đa luồng, đa nền tảng.</p>
+            </div>
+
+            <div class="curriculum__timeline">
+                <!-- Session 1 -->
+                <div class="session-card" data-aos>
+                    <div class="session-card__marker">
+                        <span class="session-card__number">01</span>
+                    </div>
+                    <div class="session-card__content">
+                        <h3 class="session-card__title">Phân tích bán content & Database đa chủ đề</h3>
+                        <p class="session-card__desc">
+                            Hiểu sâu cách phân tích content, xử lý database đa chủ đề với Make AI.
+                            Xây dựng nền tảng tư duy <strong>"Kỹ sư Content"</strong> — tận dụng AI làm tài nguyên đa
+                            nền tảng.
+                        </p>
+                        <div class="session-card__tags">
+                            <span class="tag tag--ai">Make AI</span>
+                            <span class="tag tag--content">Content Analysis</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Session 2 -->
+                <div class="session-card" data-aos>
+                    <div class="session-card__marker">
+                        <span class="session-card__number">02</span>
+                    </div>
+                    <div class="session-card__content">
+                        <h3 class="session-card__title">Thủ thuật Vibecoding cho "non-coder"</h3>
+                        <p class="session-card__desc">
+                            Vibecoding lỏ dành cho những người không biết gì về Code — giống tui.
+                            Tự tay <strong>"đúc" tool</strong>, làm ra công cụ phù hợp 100% với đặc thù công việc cá
+                            nhân.
+                        </p>
+                        <div class="session-card__tags">
+                            <span class="tag tag--vibe">Vibe Coding</span>
+                            <span class="tag tag--tool">Custom Tools</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Session 3 -->
+                <div class="session-card" data-aos>
+                    <div class="session-card__marker">
+                        <span class="session-card__number">03</span>
+                    </div>
+                    <div class="session-card__content">
+                        <h3 class="session-card__title">Auto Prompt từ dữ liệu Make AI & Tool lỏ</h3>
+                        <p class="session-card__desc">
+                            Tối ưu hóa prompt cho Google Veo từ dữ liệu Make AI.
+                            Kết hợp <strong>tool tự build</strong> để tạo ra pipeline sản xuất video hoàn chỉnh.
+                        </p>
+                        <div class="session-card__tags">
+                            <span class="tag tag--ai">Auto Prompt</span>
+                            <span class="tag tag--vibe">Google Veo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Session 4 -->
+                <div class="session-card" data-aos>
+                    <div class="session-card__marker">
+                        <span class="session-card__number">04</span>
+                    </div>
+                    <div class="session-card__content">
+                        <h3 class="session-card__title">Áp dụng Make AI, Tool lỏ & G-labs vượt bản quyền</h3>
+                        <p class="session-card__desc">
+                            Lớp áo phòng vệ mà nhiều người đang dùng nhưng chưa tối ưu: <strong>G-labs</strong>.
+                            "Chấp" mọi thể loại quét bản quyền — khả năng ăn gậy bản quyền là <strong>LUÔN HIỆN
+                                HỮU</strong>,
+                            nên phải biết cách vận dụng.
+                        </p>
+                        <div class="session-card__tags">
+                            <span class="tag tag--content">G-labs</span>
+                            <span class="tag tag--ai">Copyright Shield</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MAKE AI WORKFLOWS ===== -->
+    <section class="workflows" id="workflows">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Make AI trong thực tế</span>
+                <h2 class="section-title">Từ <span class="gradient-text">cơ bản</span> đến <span
+                        class="gradient-text-alt">đa nền tảng</span></h2>
+                <p class="section-desc">Các tiến trình (Scenario) thực tế trên Make.com — từ quản lí nội dung đơn giản
+                    đến hệ thống auto-post đa luồng, đa nền tảng.</p>
+            </div>
+
+            <!-- TIER 1: Basic -->
+            <div class="wf-tier" data-aos>
+                <div class="wf-tier__header">
+                    <span class="wf-tier__badge wf-tier__badge--basic">Cơ bản</span>
+                    <h3 class="wf-tier__title">Auto quản lí nội dung YouTube</h3>
+                    <p class="wf-tier__desc">Tự động lấy tiêu đề, transcript từ YouTube → tạo Google Drive, Docs, Sheets
+                        quản lí từng file → auto prompt.</p>
+                </div>
+                <div class="wf-flow">
+                    <div class="wf-node wf-node--youtube">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z" />
+                                <polygon fill="#fff" points="9.545 15.568 15.818 12 9.545 8.432" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">YouTube</span>
+                        <span class="wf-node__sub">Lấy Video</span>
+                    </div>
+                    <div class="wf-connector"><span>→</span></div>
+                    <div class="wf-node wf-node--text">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22"
+                                height="22">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                <polyline points="14 2 14 8 20 8" />
+                                <line x1="16" y1="13" x2="8" y2="13" />
+                                <line x1="16" y1="17" x2="8" y2="17" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">Text Parser</span>
+                        <span class="wf-node__sub">Transcript</span>
+                    </div>
+                    <div class="wf-connector"><span>→</span></div>
+                    <div class="wf-node wf-node--drive">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                                <path
+                                    d="M7.71 3.5L1.15 15l4.58 7.5h13.54l4.58-7.5L17.29 3.5H7.71zm-.85 1.65h5.28L6.4 15.53H1.12l5.74-10.38zm6.14 0h5.28l5.74 10.38h-5.28L13 5.15zM12 6.94l5.34 9.64H6.66L12 6.94zM1.46 16.53h5.07l2.67 4.82H4.13L1.46 16.53zm14.01 0h5.07l-2.67 4.82h-5.07l2.67-4.82z"
+                                    fill="#4285F4" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">Google Drive</span>
+                        <span class="wf-node__sub">Tạo Folder</span>
+                    </div>
+                    <div class="wf-connector"><span>→</span></div>
+                    <div class="wf-node wf-node--docs">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z"
+                                    fill="#4285F4" />
+                                <path d="M14 2v6h6" fill="#A1C2FA" />
+                                <rect x="8" y="12" width="8" height="1.5" rx=".5" fill="#fff" />
+                                <rect x="8" y="15" width="6" height="1.5" rx=".5" fill="#fff" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">Google Docs</span>
+                        <span class="wf-node__sub">Lưu Script</span>
+                    </div>
+                    <div class="wf-connector"><span>→</span></div>
+                    <div class="wf-node wf-node--sheets">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                                <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"
+                                    fill="#0F9D58" />
+                                <rect x="6" y="7" width="5" height="3" rx=".5" fill="#fff" />
+                                <rect x="13" y="7" width="5" height="3" rx=".5" fill="#fff" />
+                                <rect x="6" y="11.5" width="5" height="3" rx=".5" fill="#fff" />
+                                <rect x="13" y="11.5" width="5" height="3" rx=".5" fill="#fff" />
+                                <rect x="6" y="16" width="5" height="2" rx=".5" fill="#fff" />
+                                <rect x="13" y="16" width="5" height="2" rx=".5" fill="#fff" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">Google Sheets</span>
+                        <span class="wf-node__sub">Database</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TIER 2: Intermediate -->
+            <div class="wf-tier" data-aos>
+                <div class="wf-tier__header">
+                    <span class="wf-tier__badge wf-tier__badge--mid">Trung cấp</span>
+                    <h3 class="wf-tier__title">1 Script → 1 Nền tảng</h3>
+                    <p class="wf-tier__desc">Từ 1 script đầu vào → AI rewrite → auto prompt video → render → upload lên
+                        1 nền tảng.</p>
+                </div>
+                <div class="wf-flow">
+                    <div class="wf-node wf-node--sheets">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                                <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"
+                                    fill="#0F9D58" />
+                                <rect x="6" y="7" width="5" height="3" rx=".5" fill="#fff" />
+                                <rect x="13" y="7" width="5" height="3" rx=".5" fill="#fff" />
+                                <rect x="6" y="11.5" width="5" height="3" rx=".5" fill="#fff" />
+                                <rect x="13" y="11.5" width="5" height="3" rx=".5" fill="#fff" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">Sheets</span>
+                        <span class="wf-node__sub">1 Script</span>
+                    </div>
+                    <div class="wf-connector"><span>→</span></div>
+                    <div class="wf-node wf-node--ai">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"
+                                height="22">
+                                <path d="M12 2a4 4 0 0 1 4 4v1a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z" />
+                                <path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2" />
+                                <circle cx="12" cy="10" r="1" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">AI Model</span>
+                        <span class="wf-node__sub">Rewrite</span>
+                    </div>
+                    <div class="wf-connector"><span>→</span></div>
+                    <div class="wf-node wf-node--ai">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"
+                                height="22">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">Auto Prompt</span>
+                        <span class="wf-node__sub">Veo 3</span>
+                    </div>
+                    <div class="wf-connector"><span>→</span></div>
+                    <div class="wf-node wf-node--http">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"
+                                height="22">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M2 12h20" />
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">HTTP</span>
+                        <span class="wf-node__sub">Render</span>
+                    </div>
+                    <div class="wf-connector"><span>→</span></div>
+                    <div class="wf-node wf-node--youtube">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z" />
+                                <polygon fill="#fff" points="9.545 15.568 15.818 12 9.545 8.432" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">YouTube</span>
+                        <span class="wf-node__sub">Upload</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TIER 3: Advanced -->
+            <div class="wf-tier wf-tier--advanced" data-aos>
+                <div class="wf-tier__header">
+                    <span class="wf-tier__badge wf-tier__badge--adv">Nâng cao</span>
+                    <h3 class="wf-tier__title">3 Scripts → Đa nền tảng</h3>
+                    <p class="wf-tier__desc">Multi-thread: 3 script đầu vào → Router phân luồng → AI xử lý song song →
+                        auto post lên YouTube, TikTok, Reels cùng lúc.</p>
+                </div>
+                <div class="wf-flow wf-flow--advanced">
+                    <!-- Input cluster -->
+                    <div class="wf-cluster">
+                        <div class="wf-node wf-node--sheets wf-node--sm">
+                            <div class="wf-node__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"
+                                        fill="#0F9D58" />
+                                    <rect x="6" y="8" width="5" height="3" rx=".5" fill="#fff" />
+                                    <rect x="13" y="8" width="5" height="3" rx=".5" fill="#fff" />
+                                    <rect x="6" y="13" width="5" height="3" rx=".5" fill="#fff" />
+                                    <rect x="13" y="13" width="5" height="3" rx=".5" fill="#fff" />
+                                </svg>
+                            </div>
+                            <span class="wf-node__label">Script 1</span>
+                        </div>
+                        <div class="wf-node wf-node--sheets wf-node--sm">
+                            <div class="wf-node__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"
+                                        fill="#0F9D58" />
+                                    <rect x="6" y="8" width="5" height="3" rx=".5" fill="#fff" />
+                                    <rect x="13" y="8" width="5" height="3" rx=".5" fill="#fff" />
+                                    <rect x="6" y="13" width="5" height="3" rx=".5" fill="#fff" />
+                                    <rect x="13" y="13" width="5" height="3" rx=".5" fill="#fff" />
+                                </svg>
+                            </div>
+                            <span class="wf-node__label">Script 2</span>
+                        </div>
+                        <div class="wf-node wf-node--sheets wf-node--sm">
+                            <div class="wf-node__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"
+                                        fill="#0F9D58" />
+                                    <rect x="6" y="8" width="5" height="3" rx=".5" fill="#fff" />
+                                    <rect x="13" y="8" width="5" height="3" rx=".5" fill="#fff" />
+                                    <rect x="6" y="13" width="5" height="3" rx=".5" fill="#fff" />
+                                    <rect x="13" y="13" width="5" height="3" rx=".5" fill="#fff" />
+                                </svg>
+                            </div>
+                            <span class="wf-node__label">Script 3</span>
+                        </div>
+                    </div>
+                    <div class="wf-connector"><span>→</span></div>
+                    <!-- Router -->
+                    <div class="wf-node wf-node--router">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"
+                                height="22">
+                                <circle cx="12" cy="12" r="3" />
+                                <path
+                                    d="M12 2v7M12 15v7M2 12h7M15 12h7M4.93 4.93l4.95 4.95M14.12 14.12l4.95 4.95M4.93 19.07l4.95-4.95M14.12 9.88l4.95-4.95" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">Router</span>
+                        <span class="wf-node__sub">Phân luồng</span>
+                    </div>
+                    <div class="wf-connector"><span>→</span></div>
+                    <!-- AI Processing -->
+                    <div class="wf-node wf-node--ai">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"
+                                height="22">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">AI Engine</span>
+                        <span class="wf-node__sub">Song song</span>
+                    </div>
+                    <div class="wf-connector"><span>→</span></div>
+                    <div class="wf-node wf-node--http">
+                        <div class="wf-node__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"
+                                height="22">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M2 12h20" />
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                            </svg>
+                        </div>
+                        <span class="wf-node__label">Render</span>
+                        <span class="wf-node__sub">Đa luồng</span>
+                    </div>
+                    <div class="wf-connector"><span>→</span></div>
+                    <!-- Output cluster -->
+                    <div class="wf-cluster">
+                        <div class="wf-node wf-node--youtube wf-node--sm">
+                            <div class="wf-node__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path
+                                        d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z" />
+                                    <polygon fill="#fff" points="9.545 15.568 15.818 12 9.545 8.432" />
+                                </svg>
+                            </div>
+                            <span class="wf-node__label">YouTube</span>
+                        </div>
+                        <div class="wf-node wf-node--tiktok wf-node--sm">
+                            <div class="wf-node__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path
+                                        d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1 0-5.78 2.92 2.92 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 3 15.57 6.33 6.33 0 0 0 9.37 22a6.33 6.33 0 0 0 6.37-6.23V9.03a8.16 8.16 0 0 0 3.85.97V6.69z" />
+                                </svg>
+                            </div>
+                            <span class="wf-node__label">TikTok</span>
+                        </div>
+                        <div class="wf-node wf-node--reels wf-node--sm">
+                            <div class="wf-node__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg>
+                            </div>
+                            <span class="wf-node__label">Reels</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TOOL ECOSYSTEM ===== -->
+    <section class="ecosystem" id="tools">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Hệ sinh thái</span>
+                <h2 class="section-title">Công cụ <span class="gradient-text">đi kèm</span></h2>
+                <p class="section-desc">Bộ công cụ sản xuất nội dung AI từ A–Z — được xây dựng bằng chính Vibe Coding,
+                    hỗ trợ vận hành quy mô lớn đa nền tảng.</p>
+            </div>
+
+            <!-- Tab Navigation -->
+            <div class="eco-tabs">
+                <button class="eco-tab eco-tab--active" data-tab="script">
+                    <span class="eco-tab__icon">✍️</span>
+                    <span class="eco-tab__label">Xử lý Kịch bản</span>
+                </button>
+                <button class="eco-tab" data-tab="video">
+                    <span class="eco-tab__icon">🎬</span>
+                    <span class="eco-tab__label">Sản xuất Video AI</span>
+                </button>
+                <button class="eco-tab" data-tab="support">
+                    <span class="eco-tab__icon">⚙️</span>
+                    <span class="eco-tab__label">Hỗ trợ & Tối ưu</span>
+                </button>
+            </div>
+
+            <!-- TAB 1: Script Pipeline -->
+            <div class="eco-panel eco-panel--active" id="panel-script">
+                <div class="eco-grid">
+                    <div class="eco-card" data-aos>
+                        <div class="eco-card__icon eco-card__icon--mixer">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3" />
+                            </svg>
+                        </div>
+                        <h3 class="eco-card__title">Script Mixer</h3>
+                        <p class="eco-card__desc">Trộn 2 kịch bản khác chủ đề → AI phân tích → tạo 1 bản mới độc đáo. Có
+                            Source Map xem đoạn nào lấy từ nguồn nào.</p>
+                        <div class="eco-card__tags">
+                            <span class="eco-card__tag">Batch Queue</span>
+                            <span class="eco-card__tag">Source Map</span>
+                        </div>
+                    </div>
+                    <div class="eco-card" data-aos>
+                        <div class="eco-card__icon eco-card__icon--rewrite">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
+                                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
+                            </svg>
+                        </div>
+                        <h3 class="eco-card__title">Rewrite 4D</h3>
+                        <p class="eco-card__desc">Viết lại kịch bản theo hệ thống 4 chiều — Domain, Concept, Arc,
+                            Perspective. 2-pass AI: phân tích → viết tuần tự theo chunk.</p>
+                        <div class="eco-card__tags">
+                            <span class="eco-card__tag">4D System</span>
+                            <span class="eco-card__tag">Google Docs</span>
+                        </div>
+                    </div>
+                    <div class="eco-card" data-aos>
+                        <div class="eco-card__icon eco-card__icon--matcher">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="M21 21l-4.35-4.35" />
+                                <path d="M8 11h6M11 8v6" />
+                            </svg>
+                        </div>
+                        <h3 class="eco-card__title">Script Matcher</h3>
+                        <p class="eco-card__desc">AI phân tích pool kịch bản → tìm cặp tương thích (score %) → đề xuất:
+                            cặp tốt Remix, script lẻ Rewrite. 1-click chuyển tab.</p>
+                        <div class="eco-card__tags">
+                            <span class="eco-card__tag">AI Pairing</span>
+                            <span class="eco-card__tag">Auto Transfer</span>
+                        </div>
+                    </div>
+                    <div class="eco-card eco-card--highlight" data-aos>
+                        <div class="eco-card__icon eco-card__icon--pipeline">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                            </svg>
+                        </div>
+                        <h3 class="eco-card__title">Pipeline Auto</h3>
+                        <p class="eco-card__desc">Quy trình 5 bước tự động từ URL → kịch bản hoàn chỉnh: Download → Phân
+                            tích → Rewrite → Format → Output. Bulk import CSV.</p>
+                        <div class="eco-card__tags">
+                            <span class="eco-card__tag">5-Step Auto</span>
+                            <span class="eco-card__tag">Batch</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: Video AI Production -->
+            <div class="eco-panel" id="panel-video">
+                <div class="eco-grid">
+                    <div class="eco-card eco-card--highlight" data-aos>
+                        <div class="eco-card__icon eco-card__icon--veo">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                            </svg>
+                        </div>
+                        <h3 class="eco-card__title">Veo3 Prompt</h3>
+                        <p class="eco-card__desc">SRT → batch prompt Veo3 tự động. Style preset, ref image, AI Style
+                            Analyzer, Character/B-Roll mode, 5s/segment. Merge output.</p>
+                        <div class="eco-card__tags">
+                            <span class="eco-card__tag">Batch SRT</span>
+                            <span class="eco-card__tag">Style Preset</span>
+                            <span class="eco-card__tag">Ref Image</span>
+                        </div>
+                    </div>
+                    <div class="eco-card" data-aos>
+                        <div class="eco-card__icon eco-card__icon--v2v">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="2" y="3" width="20" height="14" rx="2" />
+                                <path d="M8 21h8M12 17v4" />
+                                <path d="M7 10l3-3 3 3 4-4" />
+                            </svg>
+                        </div>
+                        <h3 class="eco-card__title">Video-to-Video</h3>
+                        <p class="eco-card__desc">"Phẫu thuật" video — giữ motion, thay hoàn toàn giao diện bằng AI
+                            Vision. Swap subject, upscale, B-Roll tự chèn.</p>
+                        <div class="eco-card__tags">
+                            <span class="eco-card__tag">Vision AI</span>
+                            <span class="eco-card__tag">Swap & Replace</span>
+                        </div>
+                    </div>
+                    <div class="eco-card" data-aos>
+                        <div class="eco-card__icon eco-card__icon--cutter">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <circle cx="6" cy="6" r="3" />
+                                <circle cx="6" cy="18" r="3" />
+                                <line x1="20" y1="4" x2="8.12" y2="15.88" />
+                                <line x1="14.47" y1="14.48" x2="20" y2="20" />
+                                <line x1="8.12" y1="8.12" x2="12" y2="12" />
+                            </svg>
+                        </div>
+                        <h3 class="eco-card__title">Video Cutter</h3>
+                        <p class="eco-card__desc">Cắt ghép multi-source từ Source Map — GPU acceleration NVENC render
+                            siêu nhanh, cross-fade mượt giữa các clip.</p>
+                        <div class="eco-card__tags">
+                            <span class="eco-card__tag">GPU NVENC</span>
+                            <span class="eco-card__tag">Multi-Source</span>
+                        </div>
+                    </div>
+                    <div class="eco-card" data-aos>
+                        <div class="eco-card__icon eco-card__icon--director">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M2 12h20" />
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                            </svg>
+                        </div>
+                        <h3 class="eco-card__title">Director AI</h3>
+                        <p class="eco-card__desc">AI phân tích nội dung kênh → đề xuất cấu hình 4D + Veo3 Style tối ưu.
+                            Confidence score, 1-click apply vào Pipeline.</p>
+                        <div class="eco-card__tags">
+                            <span class="eco-card__tag">Auto Analyze</span>
+                            <span class="eco-card__tag">1-Click Apply</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 3: Support & Optimization -->
+            <div class="eco-panel" id="panel-support">
+                <div class="eco-grid">
+                    <div class="eco-card" data-aos>
+                        <div class="eco-card__icon eco-card__icon--seo">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M18 20V10M12 20V4M6 20v-6" />
+                            </svg>
+                        </div>
+                        <h3 class="eco-card__title">SEO Generator</h3>
+                        <p class="eco-card__desc">Tiêu đề công thức, mô tả chuẩn SEO YouTube với timestamps + CTA,
+                            thumbnail ideas. Power Words tối ưu click-through.</p>
+                        <div class="eco-card__tags">
+                            <span class="eco-card__tag">YouTube SEO</span>
+                            <span class="eco-card__tag">Thumbnails</span>
+                        </div>
+                    </div>
+                    <div class="eco-card" data-aos>
+                        <div class="eco-card__icon eco-card__icon--scanner">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                        </div>
+                        <h3 class="eco-card__title">YouTube Scanner</h3>
+                        <p class="eco-card__desc">Quét channel/playlist hàng loạt → lấy URL, title, duration. Tải video
+                            hàng đợi, retry tự động. yt-dlp backend.</p>
+                        <div class="eco-card__tags">
+                            <span class="eco-card__tag">Scan & Download</span>
+                            <span class="eco-card__tag">Batch</span>
+                        </div>
+                    </div>
+                    <div class="eco-card" data-aos>
+                        <div class="eco-card__icon eco-card__icon--style">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                            </svg>
+                        </div>
+                        <h3 class="eco-card__title">Style Library</h3>
+                        <p class="eco-card__desc">Quản lý "Tam Giác Vàng" — Style + Bối cảnh + Góc quay + B-Roll. AI tự
+                            tạo style mới theo context, dịch VN tự động.</p>
+                        <div class="eco-card__tags">
+                            <span class="eco-card__tag">Preset Manager</span>
+                            <span class="eco-card__tag">AI Generate</span>
+                        </div>
+                    </div>
+                    <div class="eco-card" data-aos>
+                        <div class="eco-card__icon eco-card__icon--analyzer">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="3" y="3" width="18" height="18" rx="2" />
+                                <circle cx="8.5" cy="8.5" r="1.5" />
+                                <polyline points="21 15 16 10 5 21" />
+                            </svg>
+                        </div>
+                        <h3 class="eco-card__title">AI Style Analyzer</h3>
+                        <p class="eco-card__desc">Upload ảnh tham chiếu → AI Vision phân tích phong cách → tự động tạo
+                            style preset sẵn sàng dùng cho Veo3 prompt.</p>
+                        <div class="eco-card__tags">
+                            <span class="eco-card__tag">Image → Style</span>
+                            <span class="eco-card__tag">Vision AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== COMMAND CENTER (Mock Google Sheets) ===== -->
+    <section class="command-center" id="command-center">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Quy mô vận hành</span>
+                <h2 class="section-title">Trung tâm điều khiển <span class="gradient-text">Google Sheet</span></h2>
+                <p class="section-desc">Toàn bộ pipeline sản xuất nội dung được quản lý trên Google Sheet — từ kịch bản,
+                    kênh, API key đến timeline. Đây là hệ thống thật đang vận hành.</p>
+            </div>
+
+            <!-- Sheet Tabs -->
+            <div class="gsheet">
+                <div class="gsheet__toolbar">
+                    <div class="gsheet__toolbar-left">
+                        <span class="gsheet__icon">📊</span>
+                        <span class="gsheet__filename">Kịch bản AI Youtube Yosea</span>
+                        <span class="gsheet__star">☆</span>
+                    </div>
+                    <div class="gsheet__toolbar-right">
+                        <span class="gsheet__badge gsheet__badge--live">● LIVE</span>
+                        <span class="gsheet__count">847 rows</span>
+                    </div>
+                </div>
+
+                <!-- Sheet Nav Tabs -->
+                <div class="gsheet__tabs">
+                    <button class="gsheet__tab gsheet__tab--active" data-sheet="scripts">
+                        📝 Script Pipeline
+                    </button>
+                    <button class="gsheet__tab" data-sheet="channels">
+                        📺 Channel Manager
+                    </button>
+                    <button class="gsheet__tab" data-sheet="config">
+                        🔑 API & Config
+                    </button>
+                    <button class="gsheet__tab" data-sheet="timeline">
+                        📅 Timeline
+                    </button>
+                </div>
+
+                <!-- SHEET 1: Script Pipeline -->
+                <div class="gsheet__panel gsheet__panel--active" id="sheet-scripts">
+                    <div class="gsheet__scroll">
+                        <table class="gsheet__table">
+                            <thead>
+                                <tr>
+                                    <th class="gsheet__th gsheet__th--row">#</th>
+                                    <th class="gsheet__th" style="min-width:220px">Title</th>
+                                    <th class="gsheet__th" style="min-width:120px">Tiêu đề rút gọn</th>
+                                    <th class="gsheet__th">Script</th>
+                                    <th class="gsheet__th">Channel</th>
+                                    <th class="gsheet__th">Drive</th>
+                                    <th class="gsheet__th">Voice</th>
+                                    <th class="gsheet__th">Footage</th>
+                                    <th class="gsheet__th">Sheet Prompt</th>
+                                    <th class="gsheet__th">Chủ đề</th>
+                                    <th class="gsheet__th">Style</th>
+                                    <th class="gsheet__th">Nhân Vật</th>
+                                    <th class="gsheet__th">ID Voice</th>
+                                    <th class="gsheet__th">Word</th>
+                                    <th class="gsheet__th">Tiếng Anh</th>
+                                    <th class="gsheet__th">Link Eng</th>
+                                    <th class="gsheet__th">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">1</td>
+                                    <td class="gsheet__td gsheet__td--title">The Sunk Cost Sequence - A Stunning
+                                        Journey...</td>
+                                    <td class="gsheet__td">The Suns an...</td>
+                                    <td class="gsheet__td"><span class="gs-link">📄</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--green">Postage Vib…</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Voice_01</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--purple">Pexels</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">Tâm lý học</td>
+                                    <td class="gsheet__td">Cinematic</td>
+                                    <td class="gsheet__td">DsMprgCsFy3JI</td>
+                                    <td class="gsheet__td">2kfj…</td>
+                                    <td class="gsheet__td">2,847</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--done">DONE</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">2</td>
+                                    <td class="gsheet__td gsheet__td--title">Uncovering Mirage Deceptions - Glasses,
+                                        Warning...</td>
+                                    <td class="gsheet__td">Uncovering…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📄</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--green">Postage Vib…</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Voice_01</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--purple">Pexels</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">Psychology</td>
+                                    <td class="gsheet__td">What If</td>
+                                    <td class="gsheet__td">1sMopYLiI1VY</td>
+                                    <td class="gsheet__td">8aj2…</td>
+                                    <td class="gsheet__td">3,104</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--done">DONE</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">3</td>
+                                    <td class="gsheet__td gsheet__td--title">Unlocking the Science of Stubborn Beliefs
+                                        Interest...</td>
+                                    <td class="gsheet__td">Unlocking t…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📄</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--orange">Breaking Y…</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Voice_03</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--purple">Pexels</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">Tâm lý học</td>
+                                    <td class="gsheet__td">Cinematic</td>
+                                    <td class="gsheet__td">DoH02aze5Mcf</td>
+                                    <td class="gsheet__td">1kkd…</td>
+                                    <td class="gsheet__td">1,923</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--done">DONE</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">4</td>
+                                    <td class="gsheet__td gsheet__td--title">Steel Stage: Fight With Power, Face
+                                        Anxiety...</td>
+                                    <td class="gsheet__td">Steel Stage…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📄</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--green">Postage Vib…</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Voice_01</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--purple">Pexels</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">Psychology</td>
+                                    <td class="gsheet__td">Dark</td>
+                                    <td class="gsheet__td">CfxKlnA4XcO7</td>
+                                    <td class="gsheet__td">9mdf…</td>
+                                    <td class="gsheet__td">2,156</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--done">DONE</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">5</td>
+                                    <td class="gsheet__td gsheet__td--title">Why Fear of Judgement Billions Pay of
+                                        British...</td>
+                                    <td class="gsheet__td">Why Fear o…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📄</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--green">Postage Vib…</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Voice_02</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--purple">Pexels</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">Tâm lý học</td>
+                                    <td class="gsheet__td">Catzbye</td>
+                                    <td class="gsheet__td">DsMprgCsFy3JI</td>
+                                    <td class="gsheet__td">2kfj…</td>
+                                    <td class="gsheet__td">1,847</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--done">DONE</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">6</td>
+                                    <td class="gsheet__td gsheet__td--title">Psychology of Blasting Out Under Pressure
+                                        Techniques...</td>
+                                    <td class="gsheet__td">Psychology…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📄</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--orange">Breaking Y…</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Voice_03</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--red">Footage_AI</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">Psychology</td>
+                                    <td class="gsheet__td">Cinematic</td>
+                                    <td class="gsheet__td">MpYxVdnCsw92</td>
+                                    <td class="gsheet__td">4pfx…</td>
+                                    <td class="gsheet__td">3,401</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--render">rendering</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">7</td>
+                                    <td class="gsheet__td gsheet__td--title">If the Business Zen + Mindset Game
+                                        Liberated...</td>
+                                    <td class="gsheet__td">If the Busi…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📄</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--yellow">Veo3 Direc…</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Voice_01</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--red">Footage_AI</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">Business</td>
+                                    <td class="gsheet__td">What If</td>
+                                    <td class="gsheet__td">nsfHqpYLz3e8</td>
+                                    <td class="gsheet__td">7xvs…</td>
+                                    <td class="gsheet__td">2,654</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--render">rendering</span>
+                                    </td>
+                                </tr>
+                                <tr class="gsheet__tr--dim">
+                                    <td class="gsheet__td gsheet__td--row">8</td>
+                                    <td class="gsheet__td gsheet__td--title">Unlocking the Secrets of Psychology: Why
+                                        Better...</td>
+                                    <td class="gsheet__td">Unlocking…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📄</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--green">Postage Vib…</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Voice_02</span></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">Psychology</td>
+                                    <td class="gsheet__td">Cinematic</td>
+                                    <td class="gsheet__td">WhSqlCi1s</td>
+                                    <td class="gsheet__td">1kkd…</td>
+                                    <td class="gsheet__td">1,589</td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--queue">queued</span></td>
+                                </tr>
+                                <tr class="gsheet__tr--dim">
+                                    <td class="gsheet__td gsheet__td--row">9</td>
+                                    <td class="gsheet__td gsheet__td--title">Boost Your EQ with Stoic Disappointments...
+                                    </td>
+                                    <td class="gsheet__td">Boost Your…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📄</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--orange">Breaking Y…</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Voice_01</span></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td">Psychology</td>
+                                    <td class="gsheet__td">Dark</td>
+                                    <td class="gsheet__td">CfxKlnA4XcO7</td>
+                                    <td class="gsheet__td">9mdf…</td>
+                                    <td class="gsheet__td">2,013</td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--queue">queued</span></td>
+                                </tr>
+                                <tr class="gsheet__tr--dim">
+                                    <td class="gsheet__td gsheet__td--row">10</td>
+                                    <td class="gsheet__td gsheet__td--title">Unveiling the Currency Masterclass: Money
+                                        Decoding...</td>
+                                    <td class="gsheet__td">Unveiling t…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📄</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--yellow">Veo3 Direc…</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Voice_03</span></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td">Finance</td>
+                                    <td class="gsheet__td">Cinematic</td>
+                                    <td class="gsheet__td">DsMprgCsFy3JI</td>
+                                    <td class="gsheet__td">5xkl…</td>
+                                    <td class="gsheet__td">3,877</td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--queue">queued</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="gsheet__footer">
+                        <div class="gsheet__footer-tabs">
+                            <span class="gsheet__footer-tab gsheet__footer-tab--active">Main</span>
+                            <span class="gsheet__footer-tab">WW2</span>
+                            <span class="gsheet__footer-tab">Keyword</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color1">Finance</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color2">AI Trend</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color3">Gun</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color4">Breaking</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color5">Veo3</span>
+                            <span class="gsheet__footer-tab">Nhân vật</span>
+                            <span class="gsheet__footer-tab">Editor</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color6">Insight</span>
+                            <span class="gsheet__footer-tab">Master Channel</span>
+                            <span class="gsheet__footer-tab">Rulebook</span>
+                            <span class="gsheet__footer-tab">Style</span>
+                            <span class="gsheet__footer-tab">Key</span>
+                            <span class="gsheet__footer-tab">Gemini</span>
+                        </div>
+                        <span class="gsheet__footer-info">847 dòng × 24 cột</span>
+                    </div>
+                </div>
+
+                <!-- SHEET 2: Channel Manager -->
+                <div class="gsheet__panel" id="sheet-channels">
+                    <div class="gsheet__scroll">
+                        <table class="gsheet__table">
+                            <thead>
+                                <tr>
+                                    <th class="gsheet__th gsheet__th--row">#</th>
+                                    <th class="gsheet__th" style="min-width:160px">Channel</th>
+                                    <th class="gsheet__th">Chủ đề</th>
+                                    <th class="gsheet__th">Quốc Gia</th>
+                                    <th class="gsheet__th">Ngôn ngữ</th>
+                                    <th class="gsheet__th">Art</th>
+                                    <th class="gsheet__th">Sub</th>
+                                    <th class="gsheet__th">Goldring</th>
+                                    <th class="gsheet__th">Adsn</th>
+                                    <th class="gsheet__th">CID</th>
+                                    <th class="gsheet__th">Drive</th>
+                                    <th class="gsheet__th">Prompt</th>
+                                    <th class="gsheet__th">Videos</th>
+                                    <th class="gsheet__th">Quốc gia IP</th>
+                                    <th class="gsheet__th">Subs</th>
+                                    <th class="gsheet__th">Tên nhân Vật</th>
+                                    <th class="gsheet__th">Link</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">1</td>
+                                    <td class="gsheet__td gsheet__td--title"><span class="gs-chip gs-chip--green">Origin
+                                            Protocol</span></td>
+                                    <td class="gsheet__td">Voices</td>
+                                    <td class="gsheet__td">Mỹ</td>
+                                    <td class="gsheet__td">Tiếng Anh</td>
+                                    <td class="gsheet__td">194</td>
+                                    <td class="gsheet__td">1,400</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td">Filmora</td>
+                                    <td class="gsheet__td">UCx7…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">What If - Highend cinematic</td>
+                                    <td class="gsheet__td">US</td>
+                                    <td class="gsheet__td">1,400</td>
+                                    <td class="gsheet__td">Marcus Vane</td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">2</td>
+                                    <td class="gsheet__td gsheet__td--title"><span class="gs-chip gs-chip--orange">Besos
+                                            Bros</span></td>
+                                    <td class="gsheet__td">Tài chính</td>
+                                    <td class="gsheet__td">Canada</td>
+                                    <td class="gsheet__td">Tiếng Anh</td>
+                                    <td class="gsheet__td">87</td>
+                                    <td class="gsheet__td">3,200</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td">Filmora</td>
+                                    <td class="gsheet__td">UCm4…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">Catzbye 1041 Paper Negative</td>
+                                    <td class="gsheet__td">Canada</td>
+                                    <td class="gsheet__td">3,200</td>
+                                    <td class="gsheet__td">Jake Quinn</td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">3</td>
+                                    <td class="gsheet__td gsheet__td--title"><span
+                                            class="gs-chip gs-chip--purple">Warfare History</span></td>
+                                    <td class="gsheet__td">Lịch sử</td>
+                                    <td class="gsheet__td">UK</td>
+                                    <td class="gsheet__td">Tiếng Anh</td>
+                                    <td class="gsheet__td">156</td>
+                                    <td class="gsheet__td">8,700</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td">Premiere</td>
+                                    <td class="gsheet__td">UChk…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">Cinematic Film Noir</td>
+                                    <td class="gsheet__td">UK</td>
+                                    <td class="gsheet__td">8,700</td>
+                                    <td class="gsheet__td">Col. Ashford</td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">4</td>
+                                    <td class="gsheet__td gsheet__td--title"><span class="gs-chip gs-chip--red">Sonic
+                                            Kids AI</span></td>
+                                    <td class="gsheet__td">Kids</td>
+                                    <td class="gsheet__td">Mỹ</td>
+                                    <td class="gsheet__td">Tiếng Anh</td>
+                                    <td class="gsheet__td">312</td>
+                                    <td class="gsheet__td">12,400</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td">CapCut</td>
+                                    <td class="gsheet__td">UCpw…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">3D Animation Cartoon</td>
+                                    <td class="gsheet__td">US</td>
+                                    <td class="gsheet__td">12,400</td>
+                                    <td class="gsheet__td">Captain Blu</td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">5</td>
+                                    <td class="gsheet__td gsheet__td--title"><span class="gs-chip gs-chip--yellow">The
+                                            ZA Guide</span></td>
+                                    <td class="gsheet__td">Luật</td>
+                                    <td class="gsheet__td">Mỹ</td>
+                                    <td class="gsheet__td">Tiếng Anh</td>
+                                    <td class="gsheet__td">64</td>
+                                    <td class="gsheet__td">2,100</td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td">Filmora</td>
+                                    <td class="gsheet__td">UCnq…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">Gun Lore Documentary</td>
+                                    <td class="gsheet__td">US</td>
+                                    <td class="gsheet__td">2,100</td>
+                                    <td class="gsheet__td">D. Conway</td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">6</td>
+                                    <td class="gsheet__td gsheet__td--title"><span class="gs-chip gs-chip--blue">Empire
+                                            & Economics</span></td>
+                                    <td class="gsheet__td">Tài chính</td>
+                                    <td class="gsheet__td">Úc</td>
+                                    <td class="gsheet__td">Tiếng Anh</td>
+                                    <td class="gsheet__td">203</td>
+                                    <td class="gsheet__td">6,500</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td">Premiere</td>
+                                    <td class="gsheet__td">UCvj…</td>
+                                    <td class="gsheet__td"><span class="gs-link">📁</span></td>
+                                    <td class="gsheet__td"><span class="gs-link">📋</span></td>
+                                    <td class="gsheet__td">Digital Oil Painting</td>
+                                    <td class="gsheet__td">Australia</td>
+                                    <td class="gsheet__td">6,500</td>
+                                    <td class="gsheet__td">Helena Cross</td>
+                                    <td class="gsheet__td"><span class="gs-link">🔗</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="gsheet__footer">
+                        <div class="gsheet__footer-tabs">
+                            <span class="gsheet__footer-tab gsheet__footer-tab--active">Channel_Overview</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color1">Adsense</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color2">Analytics</span>
+                            <span class="gsheet__footer-tab">Revenue</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color3">Growth</span>
+                        </div>
+                        <span class="gsheet__footer-info">31 kênh × 18 cột</span>
+                    </div>
+                </div>
+
+                <!-- SHEET 3: API & Config -->
+                <div class="gsheet__panel" id="sheet-config">
+                    <div class="gsheet__scroll">
+                        <table class="gsheet__table">
+                            <thead>
+                                <tr>
+                                    <th class="gsheet__th gsheet__th--row">#</th>
+                                    <th class="gsheet__th" style="min-width:140px">Service</th>
+                                    <th class="gsheet__th" style="min-width:140px">Key Name</th>
+                                    <th class="gsheet__th" style="min-width:180px">API Key</th>
+                                    <th class="gsheet__th">Quota / ngày</th>
+                                    <th class="gsheet__th">Đã dùng</th>
+                                    <th class="gsheet__th">Status</th>
+                                    <th class="gsheet__th">Rotate</th>
+                                    <th class="gsheet__th">Ghi chú</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">1</td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Gemini API</span></td>
+                                    <td class="gsheet__td">gemini_main_01</td>
+                                    <td class="gsheet__td gsheet__td--key">AIzaSy●●●●●●●●●●Kx8m</td>
+                                    <td class="gsheet__td">1,500 RPD</td>
+                                    <td class="gsheet__td"><span class="gs-progress" style="--prog:78%">78%</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--done">active</span></td>
+                                    <td class="gsheet__td">Auto</td>
+                                    <td class="gsheet__td">Script generation chính</td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">2</td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Gemini API</span></td>
+                                    <td class="gsheet__td">gemini_backup_02</td>
+                                    <td class="gsheet__td gsheet__td--key">AIzaSy●●●●●●●●●●Qw3n</td>
+                                    <td class="gsheet__td">1,500 RPD</td>
+                                    <td class="gsheet__td"><span class="gs-progress" style="--prog:23%">23%</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--done">active</span></td>
+                                    <td class="gsheet__td">Auto</td>
+                                    <td class="gsheet__td">Backup khi key 01 hết quota</td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">3</td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--green">Google Veo3</span></td>
+                                    <td class="gsheet__td">veo3_prod</td>
+                                    <td class="gsheet__td gsheet__td--key">sk-veo3●●●●●●●●●8xFm</td>
+                                    <td class="gsheet__td">500 clips</td>
+                                    <td class="gsheet__td"><span class="gs-progress" style="--prog:45%">45%</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--done">active</span></td>
+                                    <td class="gsheet__td">Manual</td>
+                                    <td class="gsheet__td">Video generation — Pro tier</td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">4</td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--purple">ElevenLabs</span></td>
+                                    <td class="gsheet__td">eleven_voice_main</td>
+                                    <td class="gsheet__td gsheet__td--key">el-sk●●●●●●●●●●vN7k</td>
+                                    <td class="gsheet__td">100K chars</td>
+                                    <td class="gsheet__td"><span class="gs-progress" style="--prog:62%">62%</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--done">active</span></td>
+                                    <td class="gsheet__td">Auto</td>
+                                    <td class="gsheet__td">TTS cho toàn bộ kênh EN</td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">5</td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--orange">YouTube API</span></td>
+                                    <td class="gsheet__td">yt_data_v3</td>
+                                    <td class="gsheet__td gsheet__td--key">AIzaSy●●●●●●●●●●Hp2Q</td>
+                                    <td class="gsheet__td">10K units</td>
+                                    <td class="gsheet__td"><span class="gs-progress" style="--prog:91%">91%</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--render">near limit</span>
+                                    </td>
+                                    <td class="gsheet__td">Auto</td>
+                                    <td class="gsheet__td">Scanner + upload pipeline</td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">6</td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--red">Make.com</span></td>
+                                    <td class="gsheet__td">make_webhook_01</td>
+                                    <td class="gsheet__td gsheet__td--key">hook://●●●●●●●●●●/w8Kx</td>
+                                    <td class="gsheet__td">10K ops</td>
+                                    <td class="gsheet__td"><span class="gs-progress" style="--prog:54%">54%</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--done">active</span></td>
+                                    <td class="gsheet__td">—</td>
+                                    <td class="gsheet__td">Automation pipeline chính</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="gsheet__footer">
+                        <div class="gsheet__footer-tabs">
+                            <span class="gsheet__footer-tab gsheet__footer-tab--active">API Keys</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color1">Webhooks</span>
+                            <span class="gsheet__footer-tab">Proxy Config</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color4">Rate Limits</span>
+                            <span class="gsheet__footer-tab">Billing</span>
+                        </div>
+                        <span class="gsheet__footer-info">6 services × 14 keys active</span>
+                    </div>
+                </div>
+
+                <!-- SHEET 4: Timeline -->
+                <div class="gsheet__panel" id="sheet-timeline">
+                    <div class="gsheet__scroll">
+                        <table class="gsheet__table">
+                            <thead>
+                                <tr>
+                                    <th class="gsheet__th gsheet__th--row">#</th>
+                                    <th class="gsheet__th" style="min-width:120px">Ngày</th>
+                                    <th class="gsheet__th" style="min-width:120px">Channel</th>
+                                    <th class="gsheet__th" style="min-width:180px">Video Title</th>
+                                    <th class="gsheet__th">Script</th>
+                                    <th class="gsheet__th">Voice</th>
+                                    <th class="gsheet__th">Render</th>
+                                    <th class="gsheet__th">Upload</th>
+                                    <th class="gsheet__th">SEO</th>
+                                    <th class="gsheet__th">Trạng thái</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">1</td>
+                                    <td class="gsheet__td">12/02/2026</td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--green">Origin Protocol</span>
+                                    </td>
+                                    <td class="gsheet__td gsheet__td--title">The Sunk Cost Sequence...</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--done">published</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">2</td>
+                                    <td class="gsheet__td">12/02/2026</td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--orange">Besos Bros</span></td>
+                                    <td class="gsheet__td gsheet__td--title">AI & Bitcoin Strategy 2026...</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--render">⏳</span></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--render">rendering</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">3</td>
+                                    <td class="gsheet__td">12/02/2026</td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--purple">Warfare History</span>
+                                    </td>
+                                    <td class="gsheet__td gsheet__td--title">The Forgotten Battle of Kursk...</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--render">⏳</span></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--render">rendering</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">4</td>
+                                    <td class="gsheet__td">13/02/2026</td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--red">Sonic Kids AI</span></td>
+                                    <td class="gsheet__td gsheet__td--title">Captain Blu Saves the Ocean...</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--queue">⌛</span></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--queue">queued</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="gsheet__td gsheet__td--row">5</td>
+                                    <td class="gsheet__td">13/02/2026</td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--green">Origin Protocol</span>
+                                    </td>
+                                    <td class="gsheet__td gsheet__td--title">Mirage Deceptions: Warning Signs...</td>
+                                    <td class="gsheet__td"><span class="gs-check">✅</span></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--queue">⌛</span></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--queue">queued</span></td>
+                                </tr>
+                                <tr class="gsheet__tr--dim">
+                                    <td class="gsheet__td gsheet__td--row">6</td>
+                                    <td class="gsheet__td">14/02/2026</td>
+                                    <td class="gsheet__td"><span class="gs-chip gs-chip--blue">Empire & Econ</span></td>
+                                    <td class="gsheet__td gsheet__td--title">Central Bank Digital Currency...</td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"></td>
+                                    <td class="gsheet__td"><span class="gs-status gs-status--queue">planned</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="gsheet__footer">
+                        <div class="gsheet__footer-tabs">
+                            <span class="gsheet__footer-tab gsheet__footer-tab--active">Tuần 07</span>
+                            <span class="gsheet__footer-tab">Tuần 08</span>
+                            <span class="gsheet__footer-tab">Tuần 09</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color2">Backlog</span>
+                            <span class="gsheet__footer-tab gsheet__footer-tab--color5">Archive</span>
+                        </div>
+                        <span class="gsheet__footer-info">6 kênh × 30 video / tuần</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats bar -->
+            <div class="gsheet__stats" data-aos>
+                <div class="gsheet__stat">
+                    <span class="gsheet__stat-number">3,000+</span>
+                    <span class="gsheet__stat-label">Kịch bản sẵn sàng</span>
+                </div>
+                <div class="gsheet__stat">
+                    <span class="gsheet__stat-number">25</span>
+                    <span class="gsheet__stat-label">Kênh đang vận hành</span>
+                </div>
+                <div class="gsheet__stat">
+                    <span class="gsheet__stat-number">3</span>
+                    <span class="gsheet__stat-label">Người cân team</span>
+                </div>
+                <div class="gsheet__stat">
+                    <span class="gsheet__stat-number">1,225+</span>
+                    <span class="gsheet__stat-label">Video / tuần</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REAL TALK (Disclaimers) ===== -->
+    <section class="disclaimers" id="disclaimers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Mấy điểm cần rõ</span>
+                <h2 class="section-title">Tui <span class="gradient-text-alt">KHÔNG</span> làm những thứ này</h2>
+                <p class="section-desc">Trước khi vào việc, cần làm rõ để anh em khỏi vỡ mộng.</p>
+            </div>
+
+            <div class="disclaimers__grid">
+                <div class="disclaimer-card" data-aos>
+                    <div class="disclaimer-card__icon">🚫</div>
+                    <h3 class="disclaimer-card__title">Không "Dev tool" cho xài sẵn</h3>
+                    <p class="disclaimer-card__desc">
+                        Tui không phát tool có sẵn rồi bảo "xài đi". Mỗi người mỗi nhu cầu khác nhau.
+                        Cái tui dạy là <strong>Vibe Coding</strong> — sau khi hoàn thành, các ông tự tay
+                        <strong>"đúc" tool</strong> vận hành theo cá nhân, phù hợp 100% với quy trình của mình.
+                    </p>
+                </div>
+                <div class="disclaimer-card" data-aos>
+                    <div class="disclaimer-card__icon">🚫</div>
+                    <h3 class="disclaimer-card__title">Không thiết kế Matrix Make.com riêng</h3>
+                    <p class="disclaimer-card__desc">
+                        Tui nói về <strong>Logic vận hành</strong> — mổ xẻ cái Matrix nó chạy như thế nào, luồng dữ liệu
+                        đi đâu.
+                        Còn việc áp dụng vào nền tảng nào, biến tấu ra sao thì các ông phải tự vận nào.
+                        <strong>Tui đưa cần câu, không đưa cá.</strong>
+                    </p>
+                </div>
+                <div class="disclaimer-card" data-aos>
+                    <div class="disclaimer-card__icon">🚫</div>
+                    <h3 class="disclaimer-card__title">Không đưa Database có sẵn</h3>
+                    <p class="disclaimer-card__desc">
+                        Data tui không thiếu, nhưng tui sẽ không cho. Các ông phải <strong>tự đi cào (scrape)</strong>.
+                        Đây cũng chính là cái "target" — càng nhiều người "biết việc" tham gia,
+                        cái nồi cơm này mới càng phình to ra được.
+                    </p>
+                </div>
+                <div class="disclaimer-card" data-aos>
+                    <div class="disclaimer-card__icon">⚠️</div>
+                    <h3 class="disclaimer-card__title">Sự thật về Dynamic Prompt</h3>
+                    <p class="disclaimer-card__desc">
+                        Dynamic Prompt hiện tại đa phần là <strong>FOMO</strong>. Nền tảng AI (Google Veo, Sora...)
+                        càng lúc càng khắt khe. Nếu cứ phụ thuộc 100% vào AI, các ông sẽ chết trước khi thấy tiền.
+                        Dùng <strong>Code để giải phóng sức lao động</strong>, dùng <strong>Tư duy hệ thống</strong> để
+                        bảo vệ nồi cơm.
+                    </p>
+                </div>
+                <div class="disclaimer-card" data-aos>
+                    <div class="disclaimer-card__icon">🚫</div>
+                    <h3 class="disclaimer-card__title">Không hứa giàu nhanh</h3>
+                    <p class="disclaimer-card__desc">
+                        Tui không bán mộng "kiếm trăm triệu trong 30 ngày". Đây là <strong>hệ thống</strong> — cần thời
+                        gian set up,
+                        cần đầu tư hạ tầng, cần <strong>tư duy vận hành</strong>.
+                        Ai muốn ngồi mát ăn bát vàng thì đi chỗ khác.
+                    </p>
+                </div>
+                <div class="disclaimer-card" data-aos>
+                    <div class="disclaimer-card__icon">🚫</div>
+                    <h3 class="disclaimer-card__title">Không làm thay</h3>
+                    <p class="disclaimer-card__desc">
+                        Tui chỉ <strong>show logic</strong>, mổ xẻ hệ thống, cầm tay chỉ việc.
+                        Nhưng tay phải gõ vẫn là tay các ông. Ai muốn <strong>thuê người làm hộ</strong> thì đây không
+                        phải chỗ —
+                        đây là chỗ để tự mình <strong>lên đời</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== LEARNING TIMELINE ===== -->
+    <section class="timeline-section" id="timeline">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Hành trình thực tế</span>
+                <h2 class="section-title">Lộ trình <span class="gradient-text">12 tuần</span> làm quen hệ thống</h2>
+                <p class="section-desc">Dù bạn đã có kinh nghiệm YouTube, hệ sinh thái Make AI là một tầng hoàn toàn
+                    mới. Đây là bức tranh thời gian thực tế — không phải vài buổi là chạy được.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline__line"></div>
+
+                <!-- Phase 1 -->
+                <div class="timeline__phase" data-aos>
+                    <div class="timeline__dot timeline__dot--1"></div>
+                    <div class="timeline__card">
+                        <div class="timeline__header">
+                            <span class="timeline__icon">🔌</span>
+                            <div>
+                                <span class="timeline__week">Tuần 1 – 2</span>
+                                <h3 class="timeline__title">Kết nối hệ sinh thái Google</h3>
+                            </div>
+                        </div>
+                        <p class="timeline__desc">
+                            Setup Google Sheet làm trung tâm điều khiển. Kết nối Drive, Docs, làm quen cấu trúc dữ liệu
+                            đa cột,
+                            hiểu cách pipeline đọc & ghi tự động. Bước này <strong>bắt buộc</strong> — mọi thứ sau đều
+                            dựa trên nền tảng này.
+                        </p>
+                        <div class="timeline__tags">
+                            <span class="timeline__tag">Google Sheet</span>
+                            <span class="timeline__tag">Google Drive</span>
+                            <span class="timeline__tag">Google Docs</span>
+                            <span class="timeline__tag">Workspace Setup</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="timeline__phase" data-aos>
+                    <div class="timeline__dot timeline__dot--2"></div>
+                    <div class="timeline__card">
+                        <div class="timeline__header">
+                            <span class="timeline__icon">🤖</span>
+                            <div>
+                                <span class="timeline__week">Tuần 3 – 4</span>
+                                <h3 class="timeline__title">Make AI cơ bản — Script Pipeline</h3>
+                            </div>
+                        </div>
+                        <p class="timeline__desc">
+                            Học cách dùng Script Mixer, Rewrite 4D, Pipeline Auto để tạo & quản lý kịch bản hàng loạt.
+                            Hiểu cách prompt kết hợp với dữ liệu Sheet để ra output hàng trăm bài. Giai đoạn
+                            <strong>nhiều lỗi nhất</strong> — cần kiên nhẫn.
+                        </p>
+                        <div class="timeline__tags">
+                            <span class="timeline__tag">Script Mixer</span>
+                            <span class="timeline__tag">Rewrite 4D</span>
+                            <span class="timeline__tag">Pipeline Auto</span>
+                            <span class="timeline__tag">Prompt Engineering</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="timeline__phase" data-aos>
+                    <div class="timeline__dot timeline__dot--3"></div>
+                    <div class="timeline__card">
+                        <div class="timeline__header">
+                            <span class="timeline__icon">💻</span>
+                            <div>
+                                <span class="timeline__week">Tuần 5 – 6</span>
+                                <h3 class="timeline__title">Vibe Code — Non-Coding Tool Building</h3>
+                            </div>
+                        </div>
+                        <p class="timeline__desc">
+                            Bắt đầu tự build tool cá nhân bằng Vibe Coding — không cần biết code. Customize workflow
+                            riêng, tạo
+                            automation connector giữa các API. Đây là kỹ năng <strong>ít người có</strong> và là lợi thế
+                            cạnh tranh lớn nhất.
+                        </p>
+                        <div class="timeline__tags">
+                            <span class="timeline__tag">Vibe Coding</span>
+                            <span class="timeline__tag">Custom Tool</span>
+                            <span class="timeline__tag">API Connector</span>
+                            <span class="timeline__tag">No-Code / Low-Code</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 4 -->
+                <div class="timeline__phase" data-aos>
+                    <div class="timeline__dot timeline__dot--4"></div>
+                    <div class="timeline__card">
+                        <div class="timeline__header">
+                            <span class="timeline__icon">🎬</span>
+                            <div>
+                                <span class="timeline__week">Tuần 7 – 8</span>
+                                <h3 class="timeline__title">Video AI Production</h3>
+                            </div>
+                        </div>
+                        <p class="timeline__desc">
+                            Học gen video bằng Google Veo3, Video-to-Video, AI Footage. Master cách viết prompt
+                            cinematic,
+                            chọn style phù hợp kênh, và kết hợp với pipeline đã setup. Đến bước này mới <strong>bắt đầu
+                                thấy output thực tế</strong>.
+                        </p>
+                        <div class="timeline__tags">
+                            <span class="timeline__tag">Google Veo3</span>
+                            <span class="timeline__tag">Video-to-Video</span>
+                            <span class="timeline__tag">AI Footage</span>
+                            <span class="timeline__tag">Cinematic Prompt</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 5 -->
+                <div class="timeline__phase" data-aos>
+                    <div class="timeline__dot timeline__dot--5"></div>
+                    <div class="timeline__card">
+                        <div class="timeline__header">
+                            <span class="timeline__icon">📡</span>
+                            <div>
+                                <span class="timeline__week">Tuần 9 – 10</span>
+                                <h3 class="timeline__title">Nhân bản đa kênh</h3>
+                            </div>
+                        </div>
+                        <p class="timeline__desc">
+                            Clone toàn bộ workflow sang kênh mới. Setup nhân vật AI, giọng nói khác, style khác — nhưng
+                            cùng pipeline.
+                            Hiểu cách <strong>3 người cân 30 người</strong> thực sự hoạt động. Mỗi kênh mới chỉ mất vài
+                            giờ setup thay vì vài tuần.
+                        </p>
+                        <div class="timeline__tags">
+                            <span class="timeline__tag">Clone Workflow</span>
+                            <span class="timeline__tag">AI Persona</span>
+                            <span class="timeline__tag">Multi-Voice</span>
+                            <span class="timeline__tag">Multi-Channel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 6 -->
+                <div class="timeline__phase" data-aos>
+                    <div class="timeline__dot timeline__dot--6"></div>
+                    <div class="timeline__card timeline__card--final">
+                        <div class="timeline__header">
+                            <span class="timeline__icon">🌍</span>
+                            <div>
+                                <span class="timeline__week">Tuần 11 – 12+</span>
+                                <h3 class="timeline__title">Đa ngôn ngữ & Đa nền tảng</h3>
+                            </div>
+                        </div>
+                        <p class="timeline__desc">
+                            Scale sang thị trường quốc tế — tiếng Anh, tiếng Tây Ban Nha, tiếng Hindi... Mỗi ngôn ngữ =
+                            1 ma trận kênh mới.
+                            Đồng thời mở rộng sang TikTok, Facebook Reels, Shorts. Đây là lúc hệ thống <strong>bắt đầu
+                                chạy tự động</strong> và bạn chỉ giám sát.
+                        </p>
+                        <div class="timeline__tags">
+                            <span class="timeline__tag">Multi-Language</span>
+                            <span class="timeline__tag">SEO quốc tế</span>
+                            <span class="timeline__tag">TikTok / Reels</span>
+                            <span class="timeline__tag">Autopilot</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom callout -->
+            <div class="timeline__callout" data-aos>
+                <div class="timeline__callout-icon">⏱️</div>
+                <div class="timeline__callout-content">
+                    <h4 class="timeline__callout-title">Đây không phải khóa học xem xong là chạy.</h4>
+                    <p class="timeline__callout-desc">
+                        12 tuần là thời gian <strong>tối thiểu</strong> để làm quen hệ thống. Nhiều module cần chạy thực
+                        tế, gặp lỗi, debug, rồi mới hiểu sâu.
+                        Nếu bạn tìm kiếm "làm giàu nhanh" — đây <strong>không phải chỗ</strong>. Nhưng nếu bạn nghiêm
+                        túc xây hệ thống, 12 tuần sẽ cho bạn thứ mà
+                        người khác mất 12 năm tự mò.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MINDSET ===== -->
+    <section class="mindset" id="mindset">
+        <div class="container">
+            <div class="mindset__content" data-aos>
+                <span class="section-tag">Tư duy</span>
+                <h2 class="mindset__title">Chốt lại: Tư duy <span class="gradient-text">"Kỹ sư Content"</span></h2>
+                <p class="mindset__subtitle">
+                    Dự án này hướng anh em đến việc: <strong>Tận dụng AI làm tài nguyên đa nền tảng,
+                        kết hợp với các công cụ tự động hóa để tối ưu quy trình.</strong>
+                </p>
+                <div class="mindset__rules">
+                    <div class="mindset-rule">
+                        <span class="mindset-rule__icon">🤖</span>
+                        <p>Đừng để AI <strong>dắt mũi</strong>.</p>
+                    </div>
+                    <div class="mindset-rule">
+                        <span class="mindset-rule__icon">📺</span>
+                        <p>Đừng để YouTube <strong>quét sạch công sức</strong>.</p>
+                    </div>
+                    <div class="mindset-rule">
+                        <span class="mindset-rule__icon">💻</span>
+                        <p>Hãy dùng <strong>Code</strong> để giải phóng sức lao động.</p>
+                    </div>
+                    <div class="mindset-rule">
+                        <span class="mindset-rule__icon">🧠</span>
+                        <p>Dùng <strong>Tư duy hệ thống</strong> để bảo vệ nồi cơm.</p>
+                    </div>
+                </div>
+                <p class="mindset__cta">
+                    Ông nào thấy mình đủ "cứng", chấp nhận cuộc chơi sòng phẳng để lên đời làm <strong>Kỹ sư
+                        Automation</strong> — thì nhảy vào.<br>
+                    <em>Làm thông minh hơn, đừng làm chăm chỉ hơn!</em>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Câu hỏi <span class="gradient-text">thường gặp</span></h2>
+            </div>
+            <div class="faq__list">
+                <div class="faq-item" data-aos>
+                    <button class="faq-item__question">
+                        <span>Case Study này có phù hợp với Newbie không?</span>
+                        <svg class="faq-item__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p><strong>KHÔNG.</strong> Đây không phải khóa học cho newbie làm MMO, YouTube, TikTok, Reel.
+                            Đây là <strong>đòn bẩy</strong> cho anh em muốn scale up quy mô lên hệ thống —
+                            3 người cân 30 người. Sẽ có những thuật ngữ khá tốn não, nói bằng tiếng Việt còn không hiểu.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-item__question">
+                        <span>Tui có nhận được tool xài sẵn không?</span>
+                        <svg class="faq-item__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Có ContentTool v3.4 và một số tool bonus. Nhưng quan trọng hơn, tui dạy bạn <strong>Vibe
+                                Coding</strong> để tự build tool phù hợp riêng cho mình. Tui chỉ cho anh em cách "đúc"
+                            tool, tự làm ra công cụ phù hợp 100%.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-item__question">
+                        <span>Bán Content là gì? Có vi phạm bản quyền không?</span>
+                        <svg class="faq-item__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Nói thẳng là đi "mượn" chất xám, nên khả năng ăn gậy bản quyền là <strong>LUÔN HIỆN
+                                HỮU</strong>.
+                            Nhưng tui sẽ đưa cho anh em lớp áo phòng vệ: <strong>G-labs</strong> — giúp "chấp" mọi thể
+                            loại quét bản quyền. Chi tiết sẽ nói kỹ trong buổi 4.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-item__question">
+                        <span>Cần bao nhiêu vốn ngoài phí tham gia?</span>
+                        <svg class="faq-item__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Hạ tầng cần "nạp card": Make.com (~100$/năm), API AI (giá hạt dẻ), Scraping ($47/25k
+                            credits).
+                            Tổng khoảng <strong>~200$ để khởi động</strong>, sau đó là chi phí vận hành hàng tháng tùy
+                            quy mô.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-item__question">
+                        <span>Thanh toán & hoàn tiền thế nào?</span>
+                        <svg class="faq-item__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p><strong>Thanh toán trọn gói 20.000.000 VNĐ</strong> — chuyển khoản ngân hàng / MoMo /
+                            ZaloPay.
+                            Hỗ trợ <strong>trả góp 0% qua thẻ tín dụng</strong>, chia tối đa 6 tháng.
+                            <strong>Không hoàn tiền sau khi bắt đầu — liệu thì chơi =])</strong>
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-item__question">
+                        <span>Hỗ trợ sau khóa học thế nào?</span>
+                        <svg class="faq-item__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Support tận răng trong <strong>1 tháng</strong>. Sau đó vẫn được tham gia cộng đồng riêng
+                            để trao đổi, cập nhật workflow mới — chứ KHÔNG PHẢI bỏ rơi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== INVESTMENT (Infrastructure + Price) ===== -->
+    <section class="investment" id="investment">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Chi phí vận hành</span>
+                <h2 class="section-title">Hạ tầng <span class="gradient-text">"nhà máy"</span></h2>
+                <p class="section-desc">Ngoài phí tham gia, anh em chuẩn bị tinh thần "nạp card" cho hạ tầng thì máy mới
+                    chạy được.</p>
+            </div>
+
+            <!-- Infrastructure costs -->
+            <div class="infra__grid">
+                <div class="infra-card" data-aos>
+                    <div class="infra-card__header">
+                        <span class="infra-card__label">Hạ tầng 1</span>
+                        <span class="infra-card__price">~100$/năm</span>
+                    </div>
+                    <h3 class="infra-card__title">Matrix — Make.com</h3>
+                    <p class="infra-card__desc">
+                        Bộ não điều khiển toàn bộ workflow. Anh em xác định phải đóng tầm 100$/năm
+                        cho tài khoản Make.com để chạy scenario mượt mà, không bị ngắt quãng.
+                    </p>
+                    <a href="https://www.make.com/en/register?pc=gnanetads" class="infra-card__link" target="_blank"
+                        rel="noopener">
+                        👉 Đăng ký tại đây
+                    </a>
+                </div>
+                <div class="infra-card" data-aos>
+                    <div class="infra-card__header">
+                        <span class="infra-card__label">Hạ tầng 2</span>
+                        <span class="infra-card__price">Giá hạt dẻ</span>
+                    </div>
+                    <h3 class="infra-card__title">Nhiên liệu AI — API Model</h3>
+                    <p class="infra-card__desc">
+                        Muốn kịch bản hay, hình ảnh/video chất lượng cao thì phải dùng model đầu bảng
+                        (GPT-4, Claude 3.5...). API giá cực kỳ hạt dẻ để tối ưu chi phí.
+                    </p>
+                    <a href="https://key4u.shop/user/register?aff=REODXOZQ" class="infra-card__link" target="_blank"
+                        rel="noopener">
+                        👉 Đăng ký API
+                    </a>
+                </div>
+                <div class="infra-card" data-aos>
+                    <div class="infra-card__header">
+                        <span class="infra-card__label">Hạ tầng 3</span>
+                        <span class="infra-card__price">47$ / 25k credits</span>
+                    </div>
+                    <h3 class="infra-card__title">Dữ liệu nguồn — Scraping</h3>
+                    <p class="infra-card__desc">
+                        Dữ liệu từ YouTube, TikTok, Reels... có thể cào bằng tay (nếu rảnh).
+                        Hoặc dùng API để cào tự động — 47$ cho 25k lượt truy xuất full dữ liệu.
+                        <strong>Cào hết đồng này là các ông "hời" to.</strong>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Program Stats -->
+            <div class="hero__stats hero__stats--invest" data-aos>
+                <div class="stat">
+                    <span class="stat__number" data-count="20">0</span><span class="stat__suffix">tr</span>
+                    <span class="stat__label">Thay đổi tư duy</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__number" data-count="4">0</span>
+                    <span class="stat__label">Buổi thực chiến</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__number" data-count="30">0</span>
+                    <span class="stat__label">Ngày cầm tay chỉ việc</span>
+                </div>
+            </div>
+
+            <!-- Main Price -->
+            <div class="price-hero" data-aos>
+                <div class="price-hero__content">
+                    <span class="price-hero__label">Trọn gói chương trình</span>
+                    <div class="price-hero__amount">
+                        <span class="price-hero__number">20.000.000</span>
+                        <span class="price-hero__currency">VNĐ</span>
+                    </div>
+                    <div class="price-hero__installment">
+                        <span class="installment-badge">💳 Trả góp 0%</span>
+                        <span class="installment-text">qua thẻ tín dụng — chia tối đa 6 tháng</span>
+                    </div>
+                    <p class="price-hero__note">
+                        Mỗi tháng chỉ nhận <strong>10 slot</strong>. Thanh toán để giữ chỗ, đủ slot là triển ngay.
+                        Hỗ trợ tận tay <strong>1 tháng</strong> — sau đó vẫn được tham gia cộng đồng riêng để trao đổi &
+                        cập nhật.
+                    </p>
+                    <div class="price-hero__warnings">
+                        <span class="price-warning">⚠️ Không hoàn tiền với bất kì lí do nào sau khi bắt đầu</span>
+                        <span class="price-warning">⚠️ Giá có thể thay đổi theo từng đợt</span>
+                    </div>
+                    <a href="#register" class="btn btn--primary btn--lg">
+                        <span>Đăng ký ngay</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- What you get -->
+            <div class="support-section" data-aos>
+                <h3 class="support-section__title">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                        <polyline points="22 4 12 14.01 9 11.01" />
+                    </svg>
+                    Tui hỗ trợ gì & trách nhiệm đến đâu?
+                </h3>
+                <div class="support-grid">
+                    <div class="support-item support-item--yes">
+                        <span class="support-item__badge">✓ 1 tháng</span>
+                        <p><strong>Cầm tay chỉ việc</strong> — support tận răng mọi nội dung trong chương trình.
+                            Trải nghiệm thực tế, tự tay set up hệ thống Make AI đa luồng, đa nền tảng.</p>
+                    </div>
+                    <div class="support-item support-item--info">
+                        <span class="support-item__badge">↻ Sau đó</span>
+                        <p>Tham gia <strong>cộng đồng riêng</strong> để tiếp tục trao đổi, cập nhật workflow mới,
+                            và nhận hỗ trợ từ các thành viên khác đã đi trước.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA / REGISTER ===== -->
+    <section class="cta" id="register">
+        <div class="container">
+            <div class="cta__content" data-aos>
+                <h2 class="cta__title">Sẵn sàng lên đời làm<br><span class="gradient-text">Kỹ sư Automation?</span></h2>
+                <p class="cta__desc"><strong>20.000.000 VNĐ</strong> — trả góp 0% qua thẻ tín dụng. 10 slot / tháng,
+                    không hoàn tiền.
+                </p>
+                <form class="cta__form" id="ctaForm">
+                    <div class="cta__form-row">
+                        <input type="text" class="cta__input" placeholder="Họ và tên" required id="formName">
+                        <input type="email" class="cta__input" placeholder="Email" required id="formEmail">
+                    </div>
+                    <div class="cta__form-row">
+                        <input type="tel" class="cta__input" placeholder="Số điện thoại / Zalo" id="formPhone">
+                        <input type="text" class="cta__input" placeholder="Kênh YouTube hiện tại (nếu có)"
+                            id="formChannel">
+                    </div>
+                    <textarea class="cta__input cta__textarea" placeholder="Bạn đang bị tắc ở đâu? Mô tả ngắn..."
+                        rows="3" id="formMessage"></textarea>
+                    <button type="submit" class="btn btn--primary btn--lg btn--block">
+                        <span>Đăng ký giữ Slot</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 2L11 13" />
+                            <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                        </svg>
+                    </button>
+                </form>
+                <p class="cta__note">🔒 Thông tin bảo mật. Sẽ liên hệ qua Zalo/Email trong 24h.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <a href="#" class="navbar__logo">
+                    <span class="logo-az">Az</span><span class="logo-labs">Labs</span>
+                </a>
+                <p class="footer__tagline">Content bằng Code, bớt chạy bằng Cơm</p>
+                <div class="footer__socials">
+                    <a href="#" aria-label="YouTube" class="footer__social-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z" />
+                            <polygon fill="#fff" points="9.545 15.568 15.818 12 9.545 8.432" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Discord" class="footer__social-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook" class="footer__social-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer__links">
+                <div class="footer__col">
+                    <h4>Nội dung</h4>
+                    <a href="#curriculum">Lộ trình 4 buổi</a>
+                    <a href="#tools">Công cụ đi kèm</a>
+                    <a href="#investment">Chi phí</a>
+                </div>
+                <div class="footer__col">
+                    <h4>Hỗ trợ</h4>
+                    <a href="#faq">FAQ</a>
+                    <a href="#register">Đăng ký</a>
+                    <a href="#disclaimers">Disclaimers</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>© 2026 AzLabs. All rights reserved. | #MakeAI #AutomationYouTube #VibeCoding #ContentEngineering</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
